@@ -1,0 +1,22 @@
+# Get Next Line — Resume du projet
+
+**Resume**
+Ce projet consiste a implementer une fonction `get_next_line` capable de lire un fichier (ou tout descripteur) ligne par ligne. La fonction doit conserver l'etat entre les appels, gerer la memoire proprement et renvoyer chaque ligne complete, y compris le caractere de fin de ligne lorsqu'il est present.
+
+**Exigences**
+- Implementer `get_next_line(int fd)` en utilisant `read`.
+- Retourner la ligne suivante a chaque appel, ou `NULL` en fin de fichier ou en cas d'erreur.
+- Gérer un buffer de taille `BUFFER_SIZE` et conserver les restes entre appels.
+- Eviter les fuites memoire et les acces invalides.
+- Fournir une version bonus pour gerer plusieurs descripteurs en parallele (fichiers bonus inclus).
+
+**Resultat attendu**
+- Une fonction reutilisable pour lire des fichiers ou flux ligne par ligne.
+- Un comportement stable sur de grands fichiers, de petits buffers, ou des lignes tres longues.
+- Une base solide pour des outils qui analysent des fichiers ou des flux texte.
+
+**Apprentissages**
+- Gestion de la memoire dynamique et des buffers persistants.
+- Lecture bas niveau avec `read` et gestion des cas limites (EOF, erreurs, lignes vides).
+- Conception de fonctions robustes et testables.
+- Organisation de code entre fichiers `.c` et `.h` et respect de contraintes de projet.
